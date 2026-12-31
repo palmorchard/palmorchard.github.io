@@ -21,7 +21,7 @@ a{color:inherit}
 .line:hover{border-color:#fff}
 
 /* First screen */
-.hero{color:#fff;background:var(--navy) url(assets/orchard-night.svg) center bottom/cover no-repeat;padding:0 max(5vw,20px);min-height:min(100svh,860px);display:flex;flex-direction:column}
+.hero{color:#fff;background:var(--navy) url(assets/orchard-night.svg) center bottom/cover no-repeat;padding:0 max(5vw,20px);min-height:min(100svh,860px);overflow:clip;display:flex;flex-direction:column}
 header{display:flex;align-items:center;justify-content:space-between;gap:12px 28px;flex-wrap:wrap;padding-block:18px;width:100%}
 .brand{display:flex;align-items:center;gap:12px;font-size:21px;font-weight:600;text-decoration:none}
 .brand img{width:46px;height:46px;border-radius:50%}
@@ -29,14 +29,16 @@ nav{display:flex;gap:4px 24px}
 nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}
 nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--gold);text-decoration-thickness:2px}
 .stage{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:32px;width:100%}
-.stage>div{padding-block:24px 110px}
+.stage>div:first-child{padding-block:24px 110px}
 .stage .lead{margin-block:24px 34px;color:#fff;font-weight:450}
 /* A soft patch of sky behind the words, so the trees fade out there */
 .stage .lead{position:relative;isolation:isolate}
 .stage h1,.stage .row{position:relative;z-index:1}
 .stage .lead::before{content:"";position:absolute;z-index:-1;inset:16px 24px;border-radius:40px;background:#1C2A60d9;box-shadow:0 0 36px 36px #1C2A60d9}
 .row{display:flex;flex-wrap:wrap;gap:14px}
-.stage img{width:min(100%,660px);justify-self:end;align-self:end;margin-bottom:12px}
+.hand{position:relative;isolation:isolate;width:min(100%,660px);justify-self:end;align-self:end;margin-bottom:12px}
+/* Moonlight behind the hand and tree, so they stand clear of the orchard */
+.hand::before{content:"";position:absolute;z-index:-1;inset:-6% -9% -6% -5%;border-radius:50%;background:radial-gradient(closest-side,#2F4A9A 0,#263C80 62%,#22367599 84%,#22367500)}
 
 /* Apps */
 .apps{background:var(--sand)}
@@ -122,8 +124,8 @@ footer .gh{display:inline-flex;align-items:center;min-height:44px}
 @media(max-width:860px){
   .hero{min-height:0}
   .stage{grid-template-columns:minmax(0,1fr);gap:0}
-  .stage>div{padding-block:28px 0}
-  .stage img{width:min(92%,460px);justify-self:center;margin-bottom:28px}
+  .stage>div:first-child{padding-block:28px 0}
+  .hand{width:min(92%,460px);justify-self:center;margin-bottom:28px}
   .app{grid-template-columns:minmax(0,1fr)}
   .app:nth-of-type(even) .phones{order:0}
   .vow dl,.ask .in{grid-template-columns:minmax(0,1fr)}
