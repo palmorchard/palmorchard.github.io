@@ -11,7 +11,7 @@ const links = {
   calcariFdroid: "",
   calcariApk: "",
   calcariAppImage: "",
-  donate: "https://liberapay.com/palmorchard/donate",
+  donate: "",
 };
 
 for (const button of document.querySelectorAll("[data-link]")) {
