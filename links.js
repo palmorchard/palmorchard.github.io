@@ -8,6 +8,9 @@ const links = {
   truebasketFdroid: "",
   truebasketApk: "",
   truebasketAppImage: "",
+  calcariFdroid: "",
+  calcariApk: "",
+  calcariAppImage: "",
   donate: "",
 };
 

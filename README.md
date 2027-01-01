@@ -1,6 +1,7 @@
 # Palm Orchard website
 
-The front page for Palm Orchard and its apps, Castar and TrueBasket.
+The front page for Palm Orchard and its apps: Castar, TrueBasket,
+and Calcari.
 Live at <https://palmorchard.github.io>.
 
 ## Turning on a download or donation button

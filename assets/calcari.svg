@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">
+<defs>
+<radialGradient id="bg" cx=".5" cy=".42" r=".75">
+<stop offset="0" stop-color="#4B3396"/>
+<stop offset="1" stop-color="#1D1247"/>
+</radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2=".4" y2="1">
+<stop offset="0" stop-color="#FFE38A"/>
+<stop offset=".55" stop-color="#FFC24B"/>
+<stop offset="1" stop-color="#C98E1F"/>
+</linearGradient>
+<linearGradient id="blue" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#9CC6FF"/>
+<stop offset="1" stop-color="#4A84E8"/>
+</linearGradient>
+<linearGradient id="dk" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#5C93F0"/>
+<stop offset="1" stop-color="#2F62C6"/>
+</linearGradient>
+<linearGradient id="tube" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#A9CEFF"/>
+<stop offset=".5" stop-color="#5C93F0"/>
+<stop offset="1" stop-color="#2F62C6"/>
+</linearGradient>
+</defs>
+<rect width="108" height="108" fill="url(#bg)"/>
+<g transform="translate(54 54) scale(0.96) translate(-54 -54)">
+<path d="M29 45H79M29 63H79" stroke="#9CC6FF" stroke-width="3.4"/>
+<circle cx="41" cy="45" r="7.2" fill="url(#gold)" stroke="#A8761A" stroke-width="1.1"/><circle cx="41" cy="45" r="4.61" fill="none" stroke="#FFF1BF" stroke-opacity=".8" stroke-width=".9"/><circle cx="38.52" cy="42.38" r="1.08" fill="#FFFBEA"/>
+<circle cx="67" cy="45" r="7.2" fill="url(#gold)" stroke="#A8761A" stroke-width="1.1"/><circle cx="67" cy="45" r="4.61" fill="none" stroke="#FFF1BF" stroke-opacity=".8" stroke-width=".9"/><circle cx="64.53" cy="42.38" r="1.08" fill="#FFFBEA"/>
+<circle cx="41" cy="63" r="7.2" fill="url(#gold)" stroke="#A8761A" stroke-width="1.1"/><circle cx="41" cy="63" r="4.61" fill="none" stroke="#FFF1BF" stroke-opacity=".8" stroke-width=".9"/><circle cx="38.52" cy="60.38" r="1.08" fill="#FFFBEA"/>
+<circle cx="57" cy="63" r="7.2" fill="url(#gold)" stroke="#A8761A" stroke-width="1.1"/><circle cx="57" cy="63" r="4.61" fill="none" stroke="#FFF1BF" stroke-opacity=".8" stroke-width=".9"/><circle cx="54.52" cy="60.38" r="1.08" fill="#FFFBEA"/>
+<rect x="28" y="31" width="52" height="46" rx="9" fill="none" stroke="url(#blue)" stroke-width="7"/>
+</g>
+</svg>

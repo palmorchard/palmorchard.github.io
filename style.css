@@ -53,7 +53,7 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-
 .app ul{list-style:none;padding:0;display:grid;gap:14px}
 .app li{padding-left:34px;background:url(assets/leaf.svg) 0 3px/22px no-repeat}
 .phones{border-radius:36px;padding:44px 24px 0;display:flex;justify-content:center;gap:20px;overflow:hidden;height:560px;position:relative}
-.blue{background:#8DB9FF}.leaf{background:#6BDFA9}
+.blue{background:#8DB9FF}.leaf{background:#6BDFA9}.violet{background:#BBA6FF}
 .phone{flex:0 1 272px;align-self:flex-start;border:8px solid #0A0F1C;border-radius:28px;overflow:hidden;background:#10151C;box-shadow:0 22px 40px #0e183640}
 .phone+.phone{margin-top:56px}
 .phone img{width:100%;height:auto}
@@ -62,7 +62,7 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-
 /* Downloads */
 .get{background:var(--paper)}
 .get .lead{margin-block:18px 44px;color:var(--soft)}
-.ways{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) minmax(0,1fr);align-items:center;column-gap:24px}
+.ways{display:grid;grid-template-columns:minmax(0,1.7fr) repeat(3,minmax(0,1fr));align-items:center;column-gap:24px}
 .ways>*{padding-block:22px}
 .ways .rule{grid-column:1/-1;height:2px;padding:0;background:var(--navy);opacity:.14}
 .ways .head{display:flex;align-items:center;gap:12px;font-weight:600;font-size:20px;padding-top:0}
@@ -110,7 +110,7 @@ footer .gh{display:inline-flex;align-items:center;min-height:44px}
   .app{grid-template-columns:minmax(0,1fr)}
   .app:nth-of-type(even) .phones{order:0}
   .vow dl,.ask .in{grid-template-columns:minmax(0,1fr)}
-  .ways{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}
+  .ways{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:12px}
   .ways .how{grid-column:1/-1;padding-bottom:0}
   .ways .blank{display:none}
   .slot{padding-top:14px}
@@ -121,7 +121,7 @@ footer .gh{display:inline-flex;align-items:center;min-height:44px}
   .phones{height:500px;padding:32px 20px 0;border-radius:28px}
   .phone{flex-basis:270px}
   .phone+.phone{display:none}
-  .ways .head{font-size:18px}.ways .head img{width:36px;height:36px;border-radius:9px}
+  .ways{column-gap:8px}.ways .head{flex-direction:column;gap:8px;font-size:16px}.ways .soon,.ways .ready{padding:8px;font-size:15px;line-height:1.25}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
