@@ -65,7 +65,7 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-
 .ways{display:grid;grid-template-columns:minmax(0,1.7fr) repeat(3,minmax(0,1fr));align-items:center;column-gap:24px}
 .ways>*{padding-block:22px}
 .ways .rule{grid-column:1/-1;height:2px;padding:0;background:var(--navy);opacity:.14}
-.ways .head{display:flex;align-items:center;gap:12px;font-weight:600;font-size:20px;padding-top:0}
+.ways .head{display:flex;align-items:center;justify-content:center;gap:12px;font-weight:600;font-size:20px;padding-top:0}
 .ways .head img{width:44px;height:44px;border-radius:11px}
 .ways p{color:var(--soft);max-width:30em}
 .soon,.ready{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:999px;padding:8px 18px;font-weight:600;text-align:center}
