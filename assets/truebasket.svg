@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72"><defs>
-<radialGradient id="bg" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#223472"/><stop offset="1" stop-color="#0E1836"/></radialGradient>
+<radialGradient id="bg" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#14664F"/><stop offset="1" stop-color="#07301F"/></radialGradient>
 <linearGradient id="gold" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#FFE38A"/><stop offset=".55" stop-color="#FFC24B"/><stop offset="1" stop-color="#C98E1F"/></linearGradient>
 <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9CC6FF"/><stop offset="1" stop-color="#4A84E8"/></linearGradient>
 <linearGradient id="dk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5C93F0"/><stop offset="1" stop-color="#2F62C6"/></linearGradient>
